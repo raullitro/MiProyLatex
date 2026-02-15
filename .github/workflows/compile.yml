@@ -1,17 +1,17 @@
 name: Compilar LaTeX
 on: [push]
 jobs:
-build_latex:
-runs-on: ubuntu-latest
-steps:
-- name: Checkout
-uses: actions/checkout@v3
-- name: Compilar PDF
-uses: xu-cheng/latex-action@v2
-with:
-root_file: latex1.tex
-- name: Guardar PDF
-uses: actions/upload-artifact@v3
-with:
-name: PDF_Generado
-path: latex1.pdf
+** build_latex:**
+** runs-on: ubuntu-latest**
+** steps:**
+** - name: Checkout**
+** uses: actions/checkout@v3**
+** - name: Compilar PDF**
+** uses: xu-cheng/latex-action@v2**
+** with:**
+** root_file: latex1.tex**
+** - name: Guardar PDF**
+** uses: actions/upload-artifact@v3**
+** with:**
+** name: PDF_Final**
+** path: latex1.pdf**
