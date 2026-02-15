@@ -1,0 +1,9 @@
+*.aux
+*.log
+*.gz
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+texput.fls
+*.pdf
+gitignore
